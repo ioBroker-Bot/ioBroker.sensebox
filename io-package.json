@@ -71,6 +71,7 @@
     "extIcon": "https://raw.githubusercontent.com/iobroker-community-adapters/ioBroker.sensebox/master/admin/sensebox.svg?sanitize=true",
     "readme": "https://github.com/iobroker-community-adapters/ioBroker.sensebox/blob/master/README.md",
     "loglevel": "info",
+    "tier": 2,
     "mode": "daemon",
     "type": "weather",
     "compact": true,
