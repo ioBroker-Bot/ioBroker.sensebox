@@ -2,11 +2,11 @@
   "name": "iobroker.sensebox",
   "version": "0.0.2",
   "description": "Import sensor data from openSenseMap.org",
-  "author": {
-    "name": "AlCalzone",
-    "email": "d.griesel@gmx.net"
-  },
-  "homepage": "https://github.com/AlCalzone/ioBroker.sensebox",
+  "author": "AlCalzone <d.griesel@gmx.net>",
+  "contributors": [
+    "iobroker-community-adapters <iobroker-community-adapters@gmx.de>"
+  ],
+  "homepage": "https://github.com/iobroker-community-adapters/ioBroker.sensebox",
   "license": "MIT",
   "keywords": [
     "senseBox",
@@ -16,20 +16,20 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/AlCalzone/ioBroker.sensebox"
+    "url": "git+https://github.com/iobroker-community-adapters/ioBroker.sensebox.git"
   },
   "dependencies": {
-    "@iobroker/adapter-core": "^2.6.8",
+    "@iobroker/adapter-core": "^3.4.3",
     "alcalzone-shared": "^4.0.1",
     "axios": "^0.27.2"
   },
   "devDependencies": {
-    "@alcalzone/release-script": "~3.5.9",
-    "@alcalzone/release-script-plugin-iobroker": "~3.5.9",
-    "@alcalzone/release-script-plugin-license": "~3.5.9",
-    "@alcalzone/release-script-plugin-manual-review": "~3.5.9",
-    "@iobroker/adapter-dev": "^1.2.0",
-    "@iobroker/testing": "^4.1.0",
+    "@alcalzone/release-script": "^5.2.1",
+    "@alcalzone/release-script-plugin-iobroker": "^5.2.0",
+    "@alcalzone/release-script-plugin-license": "^5.2.2",
+    "@alcalzone/release-script-plugin-manual-review": "^5.2.0",
+    "@iobroker/adapter-dev": "^2.0.0",
+    "@iobroker/testing": "^6.3.5",
     "@types/chai": "^4.3.4",
     "@types/chai-as-promised": "^7.1.5",
     "@types/mocha": "^10.0.1",
@@ -52,7 +52,9 @@
     "sinon-chai": "^3.7.0",
     "source-map-support": "^0.5.21",
     "ts-node": "^10.9.1",
-    "typescript": "~4.9.5"
+    "typescript": "~4.9.5",
+    "@iobroker/eslint-config": "^2.3.4",
+    "@iobroker/types": "^8.0.0"
   },
   "main": "build/main.js",
   "files": [
@@ -81,7 +83,10 @@
     "release": "release-script"
   },
   "bugs": {
-    "url": "https://github.com/AlCalzone/ioBroker.sensebox/issues"
+    "url": "https://github.com/iobroker-community-adapters/ioBroker.sensebox/issues"
   },
-  "readmeFilename": "README.md"
+  "readmeFilename": "README.md",
+  "engines": {
+    "node": ">=22.19.0"
+  }
 }
