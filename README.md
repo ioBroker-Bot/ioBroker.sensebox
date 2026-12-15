@@ -15,6 +15,9 @@
 
 Import sensor data from openSenseMap.org
 
+## Credits
+This adapter would not have been possible without the great work of @AlCalzone (https://github.com/alcalzone), who created the previous releases of this adapter.
+
 ## Changelog
 
 <!--
@@ -26,6 +29,7 @@ Import sensor data from openSenseMap.org
 - (copilot) Adapter requires js-controller >= 7.2.5 now
 - (copilot) Adapter requires admin >= 8.3.5 now
 - (copilot) Adapter requires Node.js >= 22.19.0 now
+- (mcm1957) Adapter has been migrated to iobroker-community-adapters organisation
 
 ### 0.0.2 (2022-08-22)
 
