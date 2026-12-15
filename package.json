@@ -9,6 +9,7 @@
   "homepage": "https://github.com/iobroker-community-adapters/ioBroker.sensebox",
   "license": "MIT",
   "keywords": [
+    "ioBroker",
     "senseBox",
     "openSenseMap",
     "Luftdaten",
