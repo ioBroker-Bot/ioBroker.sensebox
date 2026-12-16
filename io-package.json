@@ -13,6 +13,7 @@
         "it": "avvertenza fissa sui timer esatti sulle versioni js-controller più vecchie\nridotto livello di log per avvertire gli errori del server (codice HTTP 5xx)",
         "es": "advertencia fija sobre los temporizadores pasados en versiones js-controller más antiguas\nmenor nivel de registro para advertir por errores del servidor (HTTP code 5xx)",
         "pl": "stwierdziła ostrzeżenie o załatwionym czaszce na starszych wersjach js\nzmniejszenie poziomu logowania w celu ostrzeżenia błędów serwerowych (kod HTTP 5xx)",
+        "uk": "виправлено попередження про таймери, що спрацювали, на старіших версіях js-controller\nзнижено рівень журналу до `warn` для помилок сервера (код HTTP 5xx)",
         "zh-cn": "对旧的丛书控制字版本长短时间的固定警告\n服务器失误的逻辑减少(HTTP代码5xx)"
       },
       "0.0.1": {
@@ -25,6 +26,7 @@
         "it": "Versione iniziale",
         "es": "Versión inicial",
         "pl": "Pierwsze wydanie",
+        "uk": "початковий випуск",
         "zh-cn": "首次出版"
       }
     },
@@ -38,6 +40,7 @@
       "it": "senseBox",
       "es": "senseBox",
       "pl": "senseBox",
+      "uk": "senseBox",
       "zh-cn": "senseBox"
     },
     "desc": {
@@ -50,6 +53,7 @@
       "it": "Importa i dati del sensore da openSenseMap.org",
       "es": "Importar datos de sensores de openSenseMap.org",
       "pl": "Importuj dane z czujników z openSenseMap.org",
+      "uk": "Імпорт даних датчиків з openSenseMap.org",
       "zh-cn": "从 openSenseMap.org 导入传感器数据"
     },
     "authors": [

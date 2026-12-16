@@ -1,0 +1,6 @@
+{
+    "Query interval": "Інтервал запиту",
+    "Milliseconds, e.g. 60000 = 1 minute": "Мілісекунди, наприклад 60000 = 1 хвилина",
+    "senseBox IDs": "Ідентифікатори senseBox",
+    "The IDs of your senseBoxes on openSenseMap.org": "Ідентифікатори ваших senseBox на openSenseMap.org"
+}
