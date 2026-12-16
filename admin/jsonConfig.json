@@ -1,0 +1,43 @@
+{
+    "i18n": true,
+    "type": "panel",
+    "items": {
+        "_logo": {
+            "type": "staticImage",
+            "src": "sensebox.svg",
+            "style": {
+                "width": "64px"
+            },
+            "xs": 12,
+            "sm": 12,
+            "md": 2,
+            "lg": 1,
+            "xl": 1
+        },
+        "queryInterval": {
+            "type": "number",
+            "label": "Query interval",
+            "help": "Milliseconds, e.g. 60000 = 1 minute",
+            "unit": "ms",
+            "min": 60000,
+            "max": 86400000,
+            "step": 1000,
+            "newLine": true,
+            "xs": 12,
+            "sm": 12,
+            "md": 6,
+            "lg": 4,
+            "xl": 4
+        },
+        "boxes": {
+            "type": "chips",
+            "label": "senseBox IDs",
+            "help": "The IDs of your senseBoxes on openSenseMap.org",
+            "xs": 12,
+            "sm": 12,
+            "md": 6,
+            "lg": 8,
+            "xl": 8
+        }
+    }
+}

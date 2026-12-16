@@ -1,0 +1,6 @@
+{
+    "Query interval": "查询间隔",
+    "Milliseconds, e.g. 60000 = 1 minute": "毫秒，例如 60000 = 1 分钟",
+    "senseBox IDs": "senseBox ID",
+    "The IDs of your senseBoxes on openSenseMap.org": "您在 openSenseMap.org 上的 senseBox 的 ID"
+}

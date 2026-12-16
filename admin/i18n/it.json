@@ -1,0 +1,6 @@
+{
+    "Query interval": "Intervallo di query",
+    "Milliseconds, e.g. 60000 = 1 minute": "Millisecondi, ad es. 60000 = 1 minuto",
+    "senseBox IDs": "ID senseBox",
+    "The IDs of your senseBoxes on openSenseMap.org": "Gli ID dei tuoi senseBox su openSenseMap.org"
+}
