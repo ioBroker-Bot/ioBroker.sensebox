@@ -76,6 +76,7 @@
     "mode": "daemon",
     "type": "weather",
     "compact": true,
+    "nogit": true,
     "connectionType": "cloud",
     "dataSource": "poll",
     "materialize": true,

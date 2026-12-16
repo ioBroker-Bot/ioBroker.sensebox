@@ -7,6 +7,10 @@
 node_modules
 nbproject
 
+# compiled output (common.nogit = true in io-package.json)
+build
+*.tsbuildinfo
+
 # npm package files
 iobroker.*.tgz
 
