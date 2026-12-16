@@ -9,11 +9,18 @@
 
 [![NPM](https://nodei.co/npm/iobroker.sensebox.png?downloads=true)](https://nodei.co/npm/iobroker.sensebox/)
 
-**Tests:** ![Test and Release](https://github.com/AlCalzone/ioBroker.sensebox/workflows/Test%20and%20Release/badge.svg)
+**Tests:** ![Test and Release](https://github.com/iobroker-community-adapters/ioBroker.sensebox/workflows/Test%20and%20Release/badge.svg)
 
 ## sensebox adapter for ioBroker
 
 Import sensor data from openSenseMap.org
+
+## Configuration
+
+- **Query interval**: how often the boxes are queried, in milliseconds (at least 60000 = 1 minute). Each interval is varied randomly between 85 % and 115 %, so the adapter does not query the API at fixed times.
+- **senseBox IDs**: the IDs of the senseBoxes to import. Type an ID and press Enter to add it. The ID is the last part of the box URL on [openSenseMap](https://opensensemap.org), e.g. `629dd1ed87a60b001c00f2d8`.
+
+Every box becomes a device `sensebox.<instance>.<boxId>` with one read-only number state per sensor.
 
 ## Credits
 This adapter would not have been possible without the great work of @AlCalzone (https://github.com/alcalzone), who created the previous releases of this adapter.
@@ -26,6 +33,10 @@ This adapter would not have been possible without the great work of @AlCalzone (
 -->
 
 ### **WORK IN PROGRESS**
+- (bluefox) The configuration dialog was migrated to JsonConfig; the query interval is now entered in milliseconds (the stored value does not change)
+- (bluefox) The adapter can only be installed from npm now, not from GitHub (the compiled code is no longer committed)
+- (bluefox) Migrated to ESLint 9 with @iobroker/eslint-config and to TypeScript 6
+- (bluefox) Updated axios to 1.x and removed the dependency alcalzone-shared
 - (copilot) Adapter requires js-controller >= 7.2.5 now
 - (copilot) Adapter requires admin >= 8.3.5 now
 - (copilot) Adapter requires Node.js >= 22.19.0 now
@@ -39,6 +50,8 @@ This adapter would not have been possible without the great work of @AlCalzone (
 ### 0.0.1 (2022-08-15)
 
 -   initial release
+
+Older changes can be found in [CHANGELOG_OLD.md](CHANGELOG_OLD.md).
 
 ## License
 
