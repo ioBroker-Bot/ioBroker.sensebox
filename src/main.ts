@@ -99,6 +99,11 @@ class Sensebox extends utils.Adapter {
                 },
             });
 
+            if (!sensor.lastMeasurement) {
+                this.log.debug(`Sensor "${sensor.title}" (${sensor._id}) of box ${boxId} has no measurement, skipping`);
+                continue;
+            }
+
             await this.setState(stateId, {
                 val: parseFloat(sensor.lastMeasurement.value),
                 ack: true,

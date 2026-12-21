@@ -9,10 +9,11 @@ export interface Sensor {
     unit: string;
     sensorType: string;
     icon: string;
-    lastMeasurement: {
+    /** Missing or null if the sensor has no measurement (yet) */
+    lastMeasurement?: {
         value: string;
         createdAt: string;
-    };
+    } | null;
 }
 
 export interface SenseBox {

@@ -31,6 +31,9 @@ This adapter would not have been possible without the great work of @AlCalzone (
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+- (bluefox) Fixed the crash of the adapter if a sensor has no measurement (`Cannot read properties of null (reading 'value')`)
+
 ### 1.0.0 (2026-12-16)
 - (bluefox) The configuration dialog was migrated to JsonConfig; the query interval is now entered in milliseconds (the stored value does not change)
 - (bluefox) The adapter can only be installed from npm now, not from GitHub (the compiled code is no longer committed)
