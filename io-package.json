@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "sensebox",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "news": {
+      "1.0.1": {
+        "en": "Fixed the crash of the adapter if a sensor has no measurement (`Cannot read properties of null (reading 'value')`)",
+        "de": "Adapterabsturz behoben, wenn ein Sensor keine Messung hat (`Werte von Null nicht lesbar) `)",
+        "ru": "Исправлен сбой адаптера при отсутствии измерений в датчике (`Невозможно прочитать свойства нулевого значения (чтение «значения») `)",
+        "pt": "Corrigida a falha do adaptador se um sensor não mede (`Não lê propriedades de nulo (lê 'valor') `)",
+        "nl": "De crash van de adapter is opgelost als een sensor geen meting heeft (`Kan de eigenschappen van null niet lezen (de 'waarde' wordt gelezen) `)",
+        "fr": "Correction du crash de l'adaptateur si aucun capteur ne mesure (`Impossible de lire les propriétés nulles (lecture de la « valeur ») `)",
+        "it": "Risolto il crash dell'adattatore se un sensore non misurava (`proprietà null (lettura 'valore') `)",
+        "es": "Se ha corregido el fallo del adaptador si un sensor no mide (`No puede leer las propiedades de un nulo (leer el «valor») `)",
+        "pl": "Naprawiono awarię adaptera, jeśli czujnik nie ma pomiaru (`Nie można odczytać właściwości null (odczyt 'wartości') `)",
+        "uk": "Виправлено помилку адаптера, якщо датчик не має вимірювання (`Неможливо прочитати властивості null (читання 'значення') `)",
+        "zh-cn": "修复了传感器没有测量值时适配器崩溃的问题（`无法读取空值的属性（读取'值'）`）"
+      },
       "1.0.0": {
         "en": "The configuration dialog was migrated to JsonConfig; the query interval is now entered in milliseconds (the stored value does not change)\nThe adapter can only be installed from npm now, not from GitHub (the compiled code is no longer committed)\nMigrated to ESLint 9 with @iobroker/eslint-config and to TypeScript 6\nUpdated axios to 1.x and removed the dependency alcalzone-shared\nAdapter requires js-controller >= 7.2.5 now\nAdapter requires admin >= 8.3.5 now\nAdapter requires Node.js >= 22.19.0 now\nAdapter has been migrated to iobroker-community-adapters organisation",
         "de": "Der Konfigurationsdialog wurde zu JSONConfig migriert; das Abfrageintervall wird nun in Millisekunden eingegeben (der Wert ändert sich nicht)\nDer Adapter kann jetzt nur von npm installiert werden, nicht von GitHub (kein Commit mehr)\nMigriert zu ESLint 9 mit @iobroker /eslint-config und TypeScript 6\nAxios auf 1.x aktualisiert und Alcalzone-Shared entfernt\nAdapter benötigt jetzt JS-Controller >= 7.2.5\nAdapter benötigt jetzt Admin >= 8.3.5\nAdapter benötigt jetzt Node.js >= 22.19.0\nDer Adapter wurde zur Organisation Iobroker-Community-Adapters migriert",

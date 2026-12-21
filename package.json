@@ -1,6 +1,6 @@
 {
   "name": "iobroker.sensebox",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Import sensor data from openSenseMap.org",
   "author": "AlCalzone <d.griesel@gmx.net>",
   "contributors": [
