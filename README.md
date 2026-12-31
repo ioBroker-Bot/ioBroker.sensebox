@@ -32,6 +32,7 @@ This adapter would not have been possible without the great work of @AlCalzone (
 	### **WORK IN PROGRESS**
 -->
 ### **WORK IN PROGRESS**
+- (copilot) Adapter requires node.js >= 22.22.2 now
 * (GermanBluefox) Removed macOS from the test matrix of the GitHub workflow (#195)
 
 ### 1.0.1 (2026-12-21)
